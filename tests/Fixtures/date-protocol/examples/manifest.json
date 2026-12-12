@@ -1,0 +1,1055 @@
+{
+  "profile": "https://momentful.io/date/profiles/core/0.0.1",
+  "cases": [
+    {
+      "file": "examples/valid/session.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/session-shifted.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Same identity after rescheduling."
+    },
+    {
+      "file": "examples/valid/mixed-representations.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "An occurrence representation allows an additional collection link without a selector (DATE section 4.8)."
+    },
+    {
+      "file": "examples/valid/unknown-language.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/all-day.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/instant.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/unknown-end.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/undated-collection.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/withdrawn.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/optional-extension.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/service.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/service-import-only-index.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": "An import-only index need not export a feed."
+    },
+    {
+      "file": "examples/valid/service-publisher.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/feed-page.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "",
+      "requestUri": "https://index-a.example/date/feeds/6dc358fe-f2ae-4052-a7c3-a119f508fd00"
+    },
+    {
+      "file": "examples/valid/feed-tail.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "",
+      "requestUri": "https://index-a.example/date/feeds/6dc358fe-f2ae-4052-a7c3-a119f508fd00?afterChangeNumber=901"
+    },
+    {
+      "file": "examples/valid/feed-authoritative-withdrawal.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "",
+      "requestUri": "https://index-a.example/date/feeds/6dc358fe-f2ae-4052-a7c3-a119f508fd00?afterChangeNumber=901"
+    },
+    {
+      "file": "examples/valid/feed-local-removal.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "",
+      "requestUri": "https://index-a.example/date/feeds/6dc358fe-f2ae-4052-a7c3-a119f508fd00?afterChangeNumber=902"
+    },
+    {
+      "file": "examples/valid/submission.json",
+      "schema": "submissionRequest",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/submission-ack.json",
+      "schema": "submissionResponse",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/valid/search-page.json",
+      "schema": "searchResponse",
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "file": "examples/invalid/recurrence-rule.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "No recurrence rules in the flat discovery record."
+    },
+    {
+      "file": "examples/invalid/collection-members.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "No membership graph in discovery records."
+    },
+    {
+      "file": "examples/invalid/content-acl.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "No content ACLs or private recipients."
+    },
+    {
+      "file": "examples/invalid/floating-datetime.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Timestamp needs a known offset."
+    },
+    {
+      "file": "examples/invalid/reversed-interval.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "End must be later than start."
+    },
+    {
+      "file": "examples/invalid/missing-default-translation.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Default name language must actually be present."
+    },
+    {
+      "file": "examples/invalid/publisher-authority.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Publication ID is outside the publisher origin."
+    },
+    {
+      "file": "examples/invalid/withdrawn-with-details.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Withdrawal must not retain the previous preview payload."
+    },
+    {
+      "file": "examples/invalid/transport-id-mismatch.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "reason": "Transport and publication IDs must agree."
+    },
+    {
+      "file": "examples/invalid/unordered-feed.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "reason": "Transport change numbers must increase."
+    },
+    {
+      "file": "examples/invalid/oversized-name.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Maximum name length is 256 Unicode codepoints."
+    },
+    {
+      "file": "examples/invalid/unknown-offset.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Unknown-offset timestamps are outside this alpha profile."
+    },
+    {
+      "file": "examples/invalid/missing-selector.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "An Entry with only a collection representation needs a selector."
+    },
+    {
+      "file": "examples/invalid/empty-language-list.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Unknown optional information is omitted, not an empty list."
+    },
+    {
+      "file": "examples/invalid/unknown-timezone.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Published timezone must exist in the IANA timezone database."
+    },
+    {
+      "file": "examples/invalid/publisher-without-feed.json",
+      "schema": "descriptorResponse",
+      "valid": false,
+      "reason": "Publisher role requires a public feed."
+    },
+    {
+      "file": "examples/invalid/feed-without-license.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "reason": "RPDE requires its license statement URI."
+    },
+    {
+      "file": "examples/invalid/fractional-timestamp.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "The alpha transport profile uses whole seconds."
+    },
+    {
+      "file": "examples/invalid/duplicate-submission-id.json",
+      "schema": "submissionRequest",
+      "valid": false,
+      "reason": "A batch may contain a publication ID only once."
+    },
+    {
+      "file": "examples/valid/expiry-relations.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Expiry on Publication and direct relation on record."
+    },
+    {
+      "file": "examples/valid/external-unknown-relation.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Unknown predicate and absent cross-origin target are preserved, not fetched."
+    },
+    {
+      "file": "examples/valid/dated-collection.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Collections may have explicit concrete time and direct relations."
+    },
+    {
+      "file": "examples/valid/undated-entry.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Entries may lack a known concrete discovery time."
+    },
+    {
+      "file": "examples/valid/expired-input.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Past expiry is valid input; it must never become public again at the same revision."
+    },
+    {
+      "file": "examples/valid/expiry-extended.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Changing expiry requires a higher original revision."
+    },
+    {
+      "file": "examples/valid/service-index-without-submission.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": "An index advertises search and feed export without submission."
+    },
+    {
+      "file": "examples/invalid/expiry-inside-record.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Expiry belongs to the Publication envelope."
+    },
+    {
+      "file": "examples/invalid/expiry-not-after-update.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Proposed expiry constraint requires expires > updated."
+    },
+    {
+      "file": "examples/invalid/expiry-unknown-offset.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Expiry must have a known timestamp offset."
+    },
+    {
+      "file": "examples/invalid/withdrawal-expiry.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Authoritative withdrawal markers do not expire."
+    },
+    {
+      "file": "examples/invalid/relation-missing-predicate.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Both predicate and target are required."
+    },
+    {
+      "file": "examples/invalid/relation-relative-target.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Relation targets are absolute URIs."
+    },
+    {
+      "file": "examples/invalid/duplicate-relation.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Identical pairs cannot be repeated."
+    },
+    {
+      "file": "examples/invalid/relation-embedded-target.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Relations do not embed target object graphs."
+    },
+    {
+      "file": "examples/invalid/expired-public-feed.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "reason": "An export must not contain expired active data.",
+      "responseAt": "2027-01-05T00:00:00Z"
+    },
+    {
+      "file": "examples/invalid/expired-public-search.json",
+      "schema": "searchResponse",
+      "valid": false,
+      "reason": "Search cannot expose an expired active publication."
+    },
+    {
+      "file": "examples/ccc-events/publications/ccc-events.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "CCC Events: CCC Events"
+    },
+    {
+      "file": "examples/ccc-events/publications/39c3.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "CCC Events: 39C3 – Power Cycles"
+    },
+    {
+      "file": "examples/ccc-events/publications/40c3.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "CCC Events: 40C3 – Model Citizens"
+    },
+    {
+      "file": "examples/ccc-events/publications/easterhegg-2027.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "CCC Events: Easterhegg 2027"
+    },
+    {
+      "file": "examples/ccc-events/publications/39c3-programme.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "CCC Events: 39C3 Schedule"
+    },
+    {
+      "file": "examples/ccc-events/publications/39c3-opening.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "CCC Events: Opening Ceremony"
+    },
+    {
+      "file": "examples/ccc-events/publications/39c3-infrastructure.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "CCC Events: Infrastructure Review"
+    },
+    {
+      "file": "examples/ccc-events/publications/39c3-closing.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "CCC Events: Closing Ceremony"
+    },
+    {
+      "file": "examples/ccc-events/publisher-service.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": "Example direct publisher; selected dataset, no submission."
+    },
+    {
+      "file": "examples/ccc-events/index-service.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": "Example exporting index with search, no submission."
+    },
+    {
+      "file": "examples/ccc-events/feed/initial-1.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Initial page: calendar and three events.",
+      "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631",
+      "responseAt": "2026-12-06T12:00:00Z"
+    },
+    {
+      "file": "examples/ccc-events/feed/initial-2.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Second page: programme and three sessions.",
+      "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=104",
+      "responseAt": "2026-12-06T12:00:00Z"
+    },
+    {
+      "file": "examples/ccc-events/feed/initial-tail.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Empty terminal page; later poll the same URI.",
+      "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=108",
+      "responseAt": "2026-12-06T12:00:00Z"
+    },
+    {
+      "file": "examples/ccc-events/search/all.json",
+      "schema": "searchResponse",
+      "valid": true,
+      "reason": "No time filter: eight records, including past events and undated records."
+    },
+    {
+      "file": "examples/ccc-events/lifecycle/infrastructure-withdrawn.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Independent hypothetical publisher action; no previous record or expiry survives."
+    },
+    {
+      "file": "examples/ccc-events/lifecycle/withdrawal-page.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Publisher withdrawal is an RPDE update carrying the minimal revision-2 envelope.",
+      "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=108",
+      "responseAt": "2026-12-07T12:00:00Z"
+    },
+    {
+      "file": "examples/ccc-events/lifecycle/withdrawal-tail.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Terminal page after the hypothetical withdrawal.",
+      "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=109",
+      "responseAt": "2026-12-07T12:00:00Z"
+    },
+    {
+      "file": "examples/ccc-events/lifecycle/expiry-page.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Independent expiry scenario: export-only removal with a local counter, no fabricated original revision.",
+      "requestUri": "https://index.example/date/feeds/d92701ad-dd58-462b-aac6-dff2ec0e0ead?afterChangeNumber=900",
+      "responseAt": "2027-01-31T00:00:00Z"
+    },
+    {
+      "file": "examples/ccc-events/lifecycle/expiry-tail.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Index feed terminal page after local expiry.",
+      "requestUri": "https://index.example/date/feeds/d92701ad-dd58-462b-aac6-dff2ec0e0ead?afterChangeNumber=901",
+      "responseAt": "2027-01-31T00:00:00Z"
+    },
+    {
+      "file": "examples/ccc-events/search/after-40c3-expiry.json",
+      "schema": "searchResponse",
+      "valid": true,
+      "reason": "Independent expiry scenario: seven records; other records do not expire by association."
+    },
+    {
+      "file": "examples/invalid/withdrawn-extension.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Withdrawals permit core identity/revision/status fields and optional reason only."
+    },
+    {
+      "file": "examples/invalid/withdrawn-required-extension.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Withdrawals permit core identity/revision/status fields and optional reason only."
+    },
+    {
+      "file": "examples/invalid/positive-min-cursor.json",
+      "schema": "descriptorResponse",
+      "valid": false,
+      "reason": "Compaction uses a replacement epoch with minCursor=0 in this draft."
+    },
+    {
+      "file": "examples/epoch-recovery/replacement-service.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": "New epoch after transport-removal compaction; current minCursor remains 0."
+    },
+    {
+      "file": "examples/epoch-recovery/before-compaction.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Retained originals include a withdrawal and long-unchanged active rows; one old transport tombstone may be compacted.",
+      "requestUri": "https://publisher.example/date/feeds/c536d623-7bfd-4a14-98e9-16499b7ce222",
+      "responseAt": "2026-12-15T12:00:00Z"
+    },
+    {
+      "file": "examples/epoch-recovery/replacement-1.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Complete replacement scan with fresh transport numbers and unchanged originals.",
+      "requestUri": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc",
+      "responseAt": "2026-12-15T12:00:00Z"
+    },
+    {
+      "file": "examples/epoch-recovery/replacement-2.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Complete replacement scan with fresh transport numbers and unchanged originals.",
+      "requestUri": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc?afterChangeNumber=2",
+      "responseAt": "2026-12-15T12:00:00Z"
+    },
+    {
+      "file": "examples/epoch-recovery/replacement-tail.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "reason": "Complete replacement scan with fresh transport numbers and unchanged originals.",
+      "requestUri": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc?afterChangeNumber=3",
+      "responseAt": "2026-12-15T12:00:00Z"
+    },
+    {
+      "file": "examples/valid/expiry-offset.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Expiry is the same instant as 2027-01-31T00:00:00Z; compare UTC instants."
+    },
+    {
+      "file": "examples/valid/search-before-offset-expiry.json",
+      "schema": "searchResponse",
+      "valid": true,
+      "reason": "One second before the UTC expiry instant, independently of display timezone."
+    },
+    {
+      "file": "examples/invalid/search-at-offset-expiry.json",
+      "schema": "searchResponse",
+      "valid": false,
+      "reason": "The +01:00 deadline equals the response cutoff in Z; it is expired at equality."
+    },
+    {
+      "file": "examples/epoch-recovery/prior-service.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": "Independent feed selection before epoch replacement; separate from the CCC initial-feed timeline."
+    },
+    {
+      "file": "examples/valid/text-string.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "All text fields accept strings; defaultLanguage never assigns their language."
+    },
+    {
+      "file": "examples/valid/text-mixed.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Strings and explicitly tagged maps mix field by field."
+    },
+    {
+      "file": "examples/valid/offline-location.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Physical attendance, international address and WGS84 point coexist."
+    },
+    {
+      "file": "examples/valid/online-location.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Virtual attendance has a public URL and no invented physical place."
+    },
+    {
+      "file": "examples/valid/hybrid-location.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Hybrid attendance describes physical and virtual participation simultaneously."
+    },
+    {
+      "file": "examples/valid/address-only.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Address fields, including country and street, are optional when unknown."
+    },
+    {
+      "file": "examples/valid/coordinates-only.json",
+      "schema": "publication",
+      "valid": true,
+      "reason": "Coordinate-only physical discovery; zero latitude is present, not missing."
+    },
+    {
+      "file": "examples/invalid/empty-string-name.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Existing nonempty text constraints apply to strings too."
+    },
+    {
+      "file": "examples/invalid/empty-string-summary.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Existing nonempty text constraints apply to strings too."
+    },
+    {
+      "file": "examples/invalid/empty-string-location-name.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Existing nonempty text constraints apply to strings too."
+    },
+    {
+      "file": "examples/invalid/empty-string-media-alt.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Existing nonempty text constraints apply to strings too."
+    },
+    {
+      "file": "examples/invalid/oversized-string-name.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "String and map-value length bounds are identical."
+    },
+    {
+      "file": "examples/invalid/oversized-string-summary.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "String and map-value length bounds are identical."
+    },
+    {
+      "file": "examples/invalid/attendance-unknown.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/online-physical-place.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/online-missing-virtual.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/hybrid-missing-physical.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/hybrid-missing-virtual.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/offline-virtual.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/virtual-without-mode.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/virtual-url-missing.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/virtual-url-http.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/virtual-url-credentials.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/virtual-type.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/postal-code-number.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/latitude-range.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/longitude-range.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/coordinate-pair.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/default-language-map-key.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Reject contradictory, incomplete or invalid discovery metadata."
+    },
+    {
+      "file": "examples/invalid/duplicate-language-key.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Raw JSON duplicate object keys remain forbidden, including escaped and und keys."
+    },
+    {
+      "file": "examples/invalid/duplicate-und-key.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Raw JSON duplicate object keys remain forbidden, including escaped and und keys."
+    },
+    {
+      "file": "examples/invalid/duplicate-escaped-und-key.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "Raw JSON duplicate object keys remain forbidden, including escaped and und keys."
+    },
+    {
+      "file": "examples/valid/service-name-string.json",
+      "schema": "descriptorResponse",
+      "valid": true
+    },
+    {
+      "file": "examples/valid/service-name-map.json",
+      "schema": "descriptorResponse",
+      "valid": true
+    },
+    {
+      "file": "examples/valid/service-name-max.json",
+      "schema": "descriptorResponse",
+      "valid": true
+    },
+    {
+      "file": "examples/invalid/service-name-empty.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-name-too-long.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-name-empty-map.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-name-language.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-name-array.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-name-missing.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-home-credentials.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-name-duplicate-key.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/timestamp-publisher/a.json",
+      "schema": "publication",
+      "valid": true
+    },
+    {
+      "file": "examples/timestamp-publisher/b.json",
+      "schema": "publication",
+      "valid": true
+    },
+    {
+      "file": "examples/timestamp-publisher/c.json",
+      "schema": "publication",
+      "valid": true
+    },
+    {
+      "file": "examples/timestamp-publisher/d.json",
+      "schema": "publication",
+      "valid": true
+    },
+    {
+      "file": "examples/timestamp-publisher/service.json",
+      "schema": "descriptorResponse",
+      "valid": true
+    },
+    {
+      "file": "examples/timestamp-publisher/page-1.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631"
+    },
+    {
+      "file": "examples/timestamp-publisher/page-2.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterTimestamp=1796558395000000&afterId=https%3A%2F%2Fclock.example%2Fdate%2Fpublications%2Fb"
+    },
+    {
+      "file": "examples/timestamp-publisher/tail.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterTimestamp=1796558395000000&afterId=https%3A%2F%2Fclock.example%2Fdate%2Fpublications%2Fd"
+    },
+    {
+      "file": "examples/invalid/timestamp-descending-ties.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631"
+    },
+    {
+      "file": "examples/invalid/timestamp-wrong-last-id.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631"
+    },
+    {
+      "file": "examples/invalid/timestamp-missing-id.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631"
+    },
+    {
+      "file": "examples/invalid/timestamp-mixed-strategies.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631"
+    },
+    {
+      "file": "examples/invalid/timestamp-repeated-id.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631"
+    },
+    {
+      "file": "examples/invalid/timestamp-without-position.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631"
+    },
+    {
+      "file": "examples/invalid/number-equal-modified.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631"
+    },
+    {
+      "file": "examples/invalid/timestamp-strategy-switch.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterTimestamp=1796558395000000&afterId=https%3A%2F%2Fclock.example%2Fdate%2Fpublications%2Fb"
+    },
+    {
+      "file": "examples/valid/service-core-only.json",
+      "schema": "descriptorResponse",
+      "valid": true
+    },
+    {
+      "file": "examples/invalid/service-rpde-without-feeds.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-feeds-without-rpde.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/valid/service-with-feed.json",
+      "schema": "descriptorResponse",
+      "valid": true
+    },
+    {
+      "file": "examples/invalid/service-search-without-profile.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-profile-without-search.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-without-core-profile.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/valid/feed-url-8000.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "file": "examples/invalid/feed-url-8001.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "file": "examples/timestamp-publisher/deleted-a.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterTimestamp=1796558395000000&afterId=https%3A%2F%2Fclock.example%2Fdate%2Fpublications%2Fd"
+    },
+    {
+      "file": "examples/timestamp-publisher/deleted-b.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterTimestamp=1796558400000000&afterId=https%3A%2F%2Fclock.example%2Fdate%2Fpublications%2Fa"
+    },
+    {
+      "file": "examples/timestamp-publisher/deleted-tail.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterTimestamp=1796558400000000&afterId=https%3A%2F%2Fclock.example%2Fdate%2Fpublications%2Fb"
+    },
+    {
+      "file": "examples/invalid/timestamp-repeated-cursor-item.json",
+      "schema": "feedResponse",
+      "valid": false,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterTimestamp=1796558395000000&afterId=https%3A%2F%2Fclock.example%2Fdate%2Fpublications%2Fa"
+    },
+    {
+      "file": "examples/valid/timestamp-raw-plus-cursor.json",
+      "schema": "feedResponse",
+      "valid": true,
+      "requestUri": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterTimestamp=1796558395000000&afterId=https://clock.example/date/publications/a+literal"
+    },
+    {
+      "file": "examples/valid/submission-mixed.json",
+      "schema": "submissionRequest",
+      "valid": true
+    },
+    {
+      "file": "examples/valid/submission-mixed-response.json",
+      "schema": "submissionResponse",
+      "valid": true
+    },
+    {
+      "file": "examples/valid/submission-deleted-unknown-response.json",
+      "schema": "submissionResponse",
+      "valid": true
+    },
+    {
+      "file": "examples/invalid/submission-deleted-with-data.json",
+      "schema": "submissionRequest",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/submission-updated-without-data.json",
+      "schema": "submissionRequest",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/submission-duplicate-cross-state-id.json",
+      "schema": "submissionRequest",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/submission-old-flat-items.json",
+      "schema": "submissionRequest",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/submission-deleted-with-revision.json",
+      "schema": "submissionResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/submission-updated-result-without-revision.json",
+      "schema": "submissionResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-relay-role.json",
+      "schema": "descriptorResponse",
+      "valid": false
+    },
+    {
+      "file": "examples/invalid/service-unknown-field.json",
+      "schema": "descriptorResponse",
+      "valid": false,
+      "reason": "The fixed descriptor form rejects unknown fields."
+    },
+    {
+      "file": "examples/valid/service-extra-profile.json",
+      "schema": "descriptorResponse",
+      "valid": true,
+      "reason": "Unknown profile URIs are allowed without implying compatibility."
+    },
+    {
+      "file": "examples/invalid/submission-wrong-profile.json",
+      "schema": "submissionRequest",
+      "valid": false,
+      "reason": "The request must declare the fixed submission profile."
+    },
+    {
+      "file": "examples/invalid/submission-deleted-noncanonical-id.json",
+      "schema": "submissionRequest",
+      "valid": false,
+      "reason": "Deleted IDs follow the same canonical identity spelling rules: an uppercase host is invalid."
+    },
+    {
+      "file": "examples/invalid/unsupported-structure.json",
+      "schema": "publication",
+      "valid": false,
+      "reason": "record.structure accepts only collection or entry."
+    }
+  ]
+}

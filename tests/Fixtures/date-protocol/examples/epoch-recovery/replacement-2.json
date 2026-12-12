@@ -1,0 +1,22 @@
+{
+  "next": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc?afterChangeNumber=3",
+  "items": [
+    {
+      "state": "updated",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/39c3-infrastructure",
+      "modified": 3,
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://publisher.example/date/publications/39c3-infrastructure",
+        "publisher": "https://publisher.example/date",
+        "revision": 2,
+        "updated": "2026-12-07T12:00:00Z",
+        "status": "withdrawn",
+        "reason": "unpublished"
+      }
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}

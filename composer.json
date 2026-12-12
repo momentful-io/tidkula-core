@@ -1,0 +1,101 @@
+{
+    "name": "tidkula/core",
+    "description": "Symfony bundle that makes public temporal content, like calendars, events and schedules, searchable",
+    "type": "symfony-bundle",
+    "license": "MPL-2.0",
+    "require": {
+        "doctrine/dbal": "^4.4",
+        "ext-ctype": "*",
+        "ext-filter": "*",
+        "ext-intl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*",
+        "opis/json-schema": "^2.6",
+        "php": ">=8.3",
+        "php-64bit": ">=8.3",
+        "psr/log": "^3.0",
+        "seld/jsonlint": "^1.11",
+        "symfony/clock": "^7.4 || ^8.0",
+        "symfony/config": "^7.4.23 || ^8.1.11",
+        "symfony/console": "^7.4 || ^8.0",
+        "symfony/dependency-injection": "^7.4 || ^8.0",
+        "symfony/event-dispatcher": "^7.4 || ^8.0",
+        "symfony/framework-bundle": "^7.4.24 || ^8.1.12",
+        "symfony/http-client": "^7.4.24 || ^8.1.12",
+        "symfony/http-client-contracts": "^3.6",
+        "symfony/http-foundation": "^7.4.23 || ^8.1.11",
+        "symfony/http-kernel": "^7.4.24 || ^8.1.12",
+        "symfony/routing": "^7.4.24 || ^8.1.12",
+        "symfony/service-contracts": "^3.6",
+        "symfony/uid": "^7.4 || ^8.0"
+    },
+    "require-dev": {
+        "ext-zlib": "*",
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5.50",
+        "symfony/filesystem": "^7.4.23 || ^8.1.11",
+        "symfony/process": "^7.4.5 || ^8.0.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tidkula\\Core\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tidkula\\Core\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress --memory-limit=512M",
+        "format:check": "php-cs-fixer fix --dry-run --diff --using-cache=no --sequential",
+        "lint": "find src config tests -name '*.php' -print0 | xargs -0 -n1 php -l"
+    },
+    "config": {
+        "allow-plugins": false,
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "platform": {
+            "php": "8.3.0"
+        }
+    },
+    "support": {
+        "issues": "https://github.com/momentful-io/tidkula-core/issues",
+        "source": "https://github.com/momentful-io/tidkula-core",
+        "docs": "https://github.com/momentful-io/tidkula-core/blob/main/docs/index.md",
+        "security": "https://github.com/momentful-io/.github/blob/main/SECURITY.md"
+    },
+    "homepage": "https://tidkula.org",
+    "keywords": [
+        "calendar",
+        "events",
+        "programme",
+        "discovery",
+        "search",
+        "date-protocol",
+        "symfony",
+        "momentful"
+    ],
+    "authors": [
+        {
+            "name": "Yoveno GmbH",
+            "homepage": "https://yoveno.com"
+        },
+        {
+            "name": "Tidkula contributors",
+            "homepage": "https://github.com/momentful-io/tidkula-core/graphs/contributors"
+        }
+    ],
+    "conflict": {
+        "paragonie/random_compat": "<2.0",
+        "symfony/cache": "<7.4.12 || >=8.0 <8.0.12",
+        "symfony/cache-contracts": "<3.6",
+        "symfony/event-dispatcher-contracts": "<3.6",
+        "symfony/filesystem": "<7.4.23 || >=8.0 <8.1.11",
+        "symfony/var-dumper": "<7.4"
+    }
+}

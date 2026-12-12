@@ -1,0 +1,46 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/date/publications/39c3-infrastructure",
+  "publisher": "https://publisher.example/date",
+  "revision": 1,
+  "updated": "2026-12-06T12:00:00Z",
+  "status": "active",
+  "record": {
+    "structure": "entry",
+    "contentTypes": [
+      "https://schema.org/Event",
+      "https://momentful.io/date/vocab#Session"
+    ],
+    "subject": "https://events.example/session/ky1O71ZngeQ",
+    "name": {
+      "en": "Infrastructure Review",
+      "de": "Infrastruktur-Rückblick"
+    },
+    "summary": {
+      "en": "A look at the congress infrastructure. No concrete session time is provided.",
+      "de": "Ein Blick auf die Kongressinfrastruktur. Eine konkrete Session-Zeit ist nicht angegeben."
+    },
+    "defaultLanguage": "en",
+    "url": "https://events.example/session/ky1O71ZngeQ",
+    "representations": [
+      {
+        "href": "https://events.example/session/ky1O71ZngeQ/ical",
+        "mediaType": "text/calendar",
+        "scope": "occurrence"
+      }
+    ],
+    "location": {
+      "name": {
+        "en": "Room Zero",
+        "de": "Raum Zero"
+      }
+    },
+    "relations": [
+      {
+        "predicate": "https://schema.org/isPartOf",
+        "target": "https://publisher.example/date/publications/39c3-programme"
+      }
+    ]
+  }
+}

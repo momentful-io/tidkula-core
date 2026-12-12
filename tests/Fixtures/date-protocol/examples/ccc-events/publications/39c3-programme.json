@@ -1,0 +1,51 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/date/publications/39c3-programme",
+  "publisher": "https://publisher.example/date",
+  "revision": 1,
+  "updated": "2026-12-06T12:00:00Z",
+  "status": "active",
+  "record": {
+    "structure": "collection",
+    "contentTypes": [
+      "https://schema.org/Collection",
+      "https://momentful.io/date/vocab#Schedule"
+    ],
+    "subject": "https://events.example/schedule/rwXgAB34xQe",
+    "name": {
+      "en": "39C3 Schedule",
+      "de": "Fahrplan 39C3"
+    },
+    "summary": {
+      "en": "Programme collection for 39C3, with separately discoverable sessions.",
+      "de": "Programmsammlung des 39C3 mit einzeln auffindbaren Sessions."
+    },
+    "defaultLanguage": "en",
+    "url": "https://events.example/schedule/rwXgAB34xQe",
+    "representations": [
+      {
+        "href": "https://events.example/schedule/rwXgAB34xQe/ical",
+        "mediaType": "text/calendar",
+        "scope": "collection"
+      },
+      {
+        "href": "https://events.example/schedule/rwXgAB34xQe/schedule.json",
+        "mediaType": "application/json",
+        "scope": "collection"
+      }
+    ],
+    "time": {
+      "kind": "date",
+      "start": "2025-12-27",
+      "end": "2025-12-31",
+      "timezone": "Europe/Berlin"
+    },
+    "relations": [
+      {
+        "predicate": "https://schema.org/isPartOf",
+        "target": "https://publisher.example/date/publications/39c3"
+      }
+    ]
+  }
+}

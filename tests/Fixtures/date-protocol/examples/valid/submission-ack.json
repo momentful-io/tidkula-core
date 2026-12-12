@@ -1,0 +1,9 @@
+{
+  "results": [
+    {
+      "id": "https://publisher.example/discovery/session-123",
+      "revision": 18,
+      "result": "accepted"
+    }
+  ]
+}

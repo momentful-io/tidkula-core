@@ -1,0 +1,66 @@
+name: Core checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - php: '8.3'
+            dependencies: lowest
+          - php: '8.3'
+            dependencies: newest
+          - php: '8.4'
+            dependencies: newest
+          - php: '8.5'
+            dependencies: newest
+          - php: '8.6'
+            dependencies: newest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, Node 24
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: intl, mbstring, pdo_sqlite, zlib
+          coverage: none
+          tools: composer:v2
+      - name: Resolve dependencies for the running PHP version
+        run: composer config --unset platform.php
+      - name: Install lowest allowed dependencies
+        if: matrix.dependencies == 'lowest'
+        run: composer update --prefer-lowest --prefer-stable --no-interaction --no-progress
+      - name: Install newest allowed dependencies
+        if: matrix.dependencies == 'newest'
+        run: composer update --prefer-stable --no-interaction --no-progress
+      - name: Check
+        run: |
+          composer validate --strict
+          composer lint
+          composer test
+          composer analyse
+          composer audit
+  locked-dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, Node 24
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: '8.3'
+          extensions: intl, mbstring, pdo_sqlite, zlib
+          coverage: none
+          tools: composer:v2
+      - name: Check committed lock
+        run: |
+          composer validate --strict
+          composer install --no-interaction --no-progress --prefer-dist
+          composer test
+          composer format:check
+          composer audit

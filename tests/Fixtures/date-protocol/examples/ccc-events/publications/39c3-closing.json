@@ -1,0 +1,51 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/date/publications/39c3-closing",
+  "publisher": "https://publisher.example/date",
+  "revision": 1,
+  "updated": "2026-12-06T12:00:00Z",
+  "status": "active",
+  "record": {
+    "structure": "entry",
+    "contentTypes": [
+      "https://schema.org/Event",
+      "https://momentful.io/date/vocab#Session"
+    ],
+    "subject": "https://events.example/session/d5yOD9vpMJj",
+    "name": {
+      "en": "Closing Ceremony",
+      "de": "Abschlussveranstaltung"
+    },
+    "summary": {
+      "en": "A closing session with a known start and no stated end time.",
+      "de": "Eine Abschlussveranstaltung mit bekanntem Beginn und ohne angegebene Endzeit."
+    },
+    "defaultLanguage": "en",
+    "url": "https://events.example/session/d5yOD9vpMJj",
+    "representations": [
+      {
+        "href": "https://events.example/session/d5yOD9vpMJj/ical",
+        "mediaType": "text/calendar",
+        "scope": "occurrence"
+      }
+    ],
+    "time": {
+      "kind": "start",
+      "start": "2025-12-30T16:00:00+01:00",
+      "timezone": "Europe/Berlin"
+    },
+    "location": {
+      "name": {
+        "en": "Room One",
+        "de": "Raum One"
+      }
+    },
+    "relations": [
+      {
+        "predicate": "https://schema.org/isPartOf",
+        "target": "https://publisher.example/date/publications/39c3-programme"
+      }
+    ]
+  }
+}

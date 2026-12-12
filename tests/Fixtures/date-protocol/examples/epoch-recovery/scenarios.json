@@ -1,0 +1,25 @@
+{
+  "description": "Independent offline epoch-compaction scenario; not a DATE wire payload. The removed transport tombstone is assumed older than 7 days.",
+  "responseAt": "2026-12-15T12:00:00Z",
+  "oldDescriptor": "examples/epoch-recovery/prior-service.json",
+  "descriptorUri": "https://publisher.example/date/service",
+  "obsoleteRequest": "https://publisher.example/date/feeds/c536d623-7bfd-4a14-98e9-16499b7ce222?afterChangeNumber=200",
+  "obsoleteResponse": "old-feed-gone.json",
+  "purgedTransportIds": [
+    "https://publisher.example/date/publications/removed-route"
+  ],
+  "pages": [
+    {
+      "requestUri": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc",
+      "file": "replacement-1.json"
+    },
+    {
+      "requestUri": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc?afterChangeNumber=2",
+      "file": "replacement-2.json"
+    },
+    {
+      "requestUri": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc?afterChangeNumber=3",
+      "file": "replacement-tail.json"
+    }
+  ]
+}

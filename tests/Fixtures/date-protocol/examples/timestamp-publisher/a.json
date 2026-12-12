@@ -1,0 +1,25 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://clock.example/date/publications/a",
+  "publisher": "https://clock.example/date",
+  "revision": 1796558395000000,
+  "updated": "2026-12-06T11:59:55Z",
+  "status": "active",
+  "record": {
+    "structure": "collection",
+    "contentTypes": [
+      "https://schema.org/Collection",
+      "https://momentful.io/date/vocab#Calendar"
+    ],
+    "name": "Conference calendar a",
+    "url": "https://events.example/calendars/a",
+    "representations": [
+      {
+        "href": "https://events.example/calendars/a.ics",
+        "mediaType": "text/calendar",
+        "scope": "collection"
+      }
+    ]
+  }
+}

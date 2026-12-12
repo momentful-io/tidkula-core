@@ -1,0 +1,44 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/date/publications/ccc-events",
+  "publisher": "https://publisher.example/date",
+  "revision": 1,
+  "updated": "2026-12-06T12:00:00Z",
+  "status": "active",
+  "record": {
+    "structure": "collection",
+    "contentTypes": [
+      "https://schema.org/Collection",
+      "https://momentful.io/date/vocab#Calendar"
+    ],
+    "subject": "https://events.example/@ccc/events",
+    "name": {
+      "en": "CCC Events",
+      "de": "CCC Events"
+    },
+    "summary": {
+      "en": "Events of the Chaos Computer Club and the Chaos community.",
+      "de": "Veranstaltungen des Chaos Computer Clubs und der Chaos-Community."
+    },
+    "defaultLanguage": "en",
+    "url": "https://events.example/@ccc/events",
+    "representations": [
+      {
+        "href": "https://events.example/@CCC/events/ical",
+        "mediaType": "text/calendar",
+        "scope": "collection"
+      },
+      {
+        "href": "https://events.example/@CCC/events/atom",
+        "mediaType": "application/atom+xml",
+        "scope": "collection"
+      },
+      {
+        "href": "https://events.example/@CCC/events/rss",
+        "mediaType": "application/rss+xml",
+        "scope": "collection"
+      }
+    ]
+  }
+}

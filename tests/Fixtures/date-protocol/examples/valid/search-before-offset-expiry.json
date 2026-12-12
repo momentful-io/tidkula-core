@@ -1,0 +1,67 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "SearchPage",
+  "id": "https://index.example/date/search",
+  "asOf": "2027-01-30T23:59:59Z",
+  "timezone": "Europe/Berlin",
+  "items": [
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/40c3",
+      "publisher": "https://publisher.example/date",
+      "revision": 2,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "entry",
+        "contentTypes": [
+          "https://schema.org/Event"
+        ],
+        "subject": "https://events.example/event/q5D4xRzyMbG",
+        "name": {
+          "en": "40C3 – Model Citizens",
+          "de": "40C3 – Model Citizens"
+        },
+        "summary": {
+          "en": "A Chaos community gathering at Hamburg Messe.",
+          "de": "Ein Treffen der Chaos-Community auf der Hamburg Messe."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/event/q5D4xRzyMbG",
+        "representations": [
+          {
+            "href": "https://events.example/event/q5D4xRzyMbG/ical",
+            "mediaType": "text/calendar",
+            "scope": "occurrence"
+          }
+        ],
+        "time": {
+          "kind": "date",
+          "start": "2026-12-27",
+          "end": "2026-12-31",
+          "timezone": "Europe/Berlin"
+        },
+        "location": {
+          "name": {
+            "en": "Hamburg Messe",
+            "de": "Hamburg Messe"
+          },
+          "address": {
+            "streetAddress": "Messeplatz 1",
+            "postalCode": "20357",
+            "addressLocality": "Hamburg",
+            "addressCountry": "DE"
+          }
+        },
+        "relations": [
+          {
+            "predicate": "https://schema.org/isPartOf",
+            "target": "https://publisher.example/date/publications/ccc-events"
+          }
+        ]
+      },
+      "expires": "2027-01-31T01:00:00+01:00"
+    }
+  ]
+}

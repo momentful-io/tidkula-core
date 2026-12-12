@@ -1,0 +1,63 @@
+{
+  "description": "Offline fixture map and expected states; not a DATE wire payload.",
+  "initial": {
+    "responseAt": "2026-12-06T12:00:00Z",
+    "descriptor": "publisher-service.json",
+    "pages": [
+      {
+        "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631",
+        "file": "feed/initial-1.json"
+      },
+      {
+        "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=104",
+        "file": "feed/initial-2.json"
+      },
+      {
+        "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=108",
+        "file": "feed/initial-tail.json"
+      }
+    ],
+    "expectedActive": 8,
+    "expectedRelations": 7,
+    "search": "search/all.json"
+  },
+  "independentBranches": {
+    "withdrawal": {
+      "startsFrom": "initial",
+      "responseAt": "2026-12-07T12:00:00Z",
+      "pages": [
+        {
+          "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=108",
+          "file": "lifecycle/withdrawal-page.json"
+        },
+        {
+          "requestUri": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=109",
+          "file": "lifecycle/withdrawal-tail.json"
+        }
+      ],
+      "expectedActive": 7,
+      "expectedWithdrawn": 1,
+      "changedId": "https://publisher.example/date/publications/39c3-infrastructure"
+    },
+    "expiry": {
+      "startsFrom": "initial",
+      "responseAt": "2027-01-31T00:00:00Z",
+      "upstreamResponseRequired": false,
+      "indexDescriptor": "index-service.json",
+      "pages": [
+        {
+          "requestUri": "https://index.example/date/feeds/d92701ad-dd58-462b-aac6-dff2ec0e0ead?afterChangeNumber=900",
+          "file": "lifecycle/expiry-page.json"
+        },
+        {
+          "requestUri": "https://index.example/date/feeds/d92701ad-dd58-462b-aac6-dff2ec0e0ead?afterChangeNumber=901",
+          "file": "lifecycle/expiry-tail.json"
+        }
+      ],
+      "expectedActive": 7,
+      "expectedWithdrawn": 0,
+      "changedId": "https://publisher.example/date/publications/40c3",
+      "search": "search/after-40c3-expiry.json"
+    }
+  }
+}

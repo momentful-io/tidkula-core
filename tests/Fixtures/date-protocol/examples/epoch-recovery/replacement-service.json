@@ -1,0 +1,32 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Service",
+  "id": "https://publisher.example/date",
+  "protocolVersion": "0.0.1",
+  "profiles": [
+    "https://momentful.io/date/profiles/core/0.0.1",
+    "https://momentful.io/date/profiles/rpde/0.0.1"
+  ],
+  "roles": [
+    "publisher"
+  ],
+  "feeds": [
+    {
+      "id": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc",
+      "url": "https://publisher.example/date/feeds/6d9fd839-9aa4-46ce-a5a2-54324db016dc",
+      "epoch": "6d9fd839-9aa4-46ce-a5a2-54324db016dc",
+      "profile": "https://momentful.io/date/profiles/rpde/0.0.1",
+      "minCursor": 0,
+      "pollInterval": 60
+    }
+  ],
+  "coverage": [
+    {
+      "publisher": "https://publisher.example/date",
+      "from": "2025-12-26T23:00:00Z",
+      "until": "2027-03-29T22:00:00Z",
+      "complete": false
+    }
+  ],
+  "name": "Example publisher"
+}

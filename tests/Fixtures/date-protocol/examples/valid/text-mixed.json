@@ -1,0 +1,73 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/date/publications/text-mixed",
+  "publisher": "https://publisher.example/date",
+  "revision": 1,
+  "updated": "2026-11-19T11:30:00Z",
+  "status": "active",
+  "record": {
+    "structure": "entry",
+    "contentTypes": [
+      "https://schema.org/Event",
+      "https://momentful.io/date/vocab#Session"
+    ],
+    "sourceType": "https://publisher.example/vocab/ConferenceSession",
+    "subject": "https://publisher.example/sessions/123",
+    "name": {
+      "en": "Explicit English",
+      "und": "Explicit unknown language"
+    },
+    "summary": "An untagged summary",
+    "defaultLanguage": "en",
+    "contentLanguages": [
+      "en"
+    ],
+    "time": {
+      "kind": "interval",
+      "start": "2026-12-28T14:00:00+01:00",
+      "end": "2026-12-28T14:45:00+01:00",
+      "timezone": "Europe/Berlin"
+    },
+    "location": {
+      "name": {
+        "de": "Gemeindehaus"
+      }
+    },
+    "keywords": [
+      "ocean",
+      "sensor data",
+      "Python"
+    ],
+    "url": "https://publisher.example/sessions/123",
+    "representations": [
+      {
+        "href": "https://publisher.example/sessions/123.ics",
+        "mediaType": "text/calendar",
+        "scope": "occurrence"
+      },
+      {
+        "href": "https://publisher.example/sessions/123.xcs",
+        "mediaType": "application/calendar+xml",
+        "scope": "occurrence"
+      },
+      {
+        "href": "https://publisher.example/api/sessions/123",
+        "mediaType": "application/json",
+        "profile": "https://publisher.example/profiles/public-session/v1",
+        "scope": "occurrence"
+      }
+    ],
+    "media": [
+      {
+        "role": "thumbnail",
+        "url": "https://images.example/poster.png",
+        "mediaType": "image/png",
+        "alt": {
+          "und": "Unknown image language",
+          "en": "Image"
+        }
+      }
+    ]
+  }
+}

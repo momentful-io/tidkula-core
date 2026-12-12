@@ -1,0 +1,141 @@
+{
+  "next": "https://publisher.example/date/feeds/c536d623-7bfd-4a14-98e9-16499b7ce222?afterChangeNumber=200",
+  "items": [
+    {
+      "state": "updated",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/ccc-events",
+      "modified": 10,
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://publisher.example/date/publications/ccc-events",
+        "publisher": "https://publisher.example/date",
+        "revision": 1,
+        "updated": "2026-12-06T12:00:00Z",
+        "status": "active",
+        "record": {
+          "structure": "collection",
+          "contentTypes": [
+            "https://schema.org/Collection",
+            "https://momentful.io/date/vocab#Calendar"
+          ],
+          "subject": "https://events.example/@ccc/events",
+          "name": {
+            "en": "CCC Events",
+            "de": "CCC Events"
+          },
+          "summary": {
+            "en": "Events of the Chaos Computer Club and the Chaos community.",
+            "de": "Veranstaltungen des Chaos Computer Clubs und der Chaos-Community."
+          },
+          "defaultLanguage": "en",
+          "url": "https://events.example/@ccc/events",
+          "representations": [
+            {
+              "href": "https://events.example/@CCC/events/ical",
+              "mediaType": "text/calendar",
+              "scope": "collection"
+            },
+            {
+              "href": "https://events.example/@CCC/events/atom",
+              "mediaType": "application/atom+xml",
+              "scope": "collection"
+            },
+            {
+              "href": "https://events.example/@CCC/events/rss",
+              "mediaType": "application/rss+xml",
+              "scope": "collection"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "state": "deleted",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/removed-route",
+      "modified": 15
+    },
+    {
+      "state": "updated",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/39c3",
+      "modified": 20,
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://publisher.example/date/publications/39c3",
+        "publisher": "https://publisher.example/date",
+        "revision": 1,
+        "updated": "2026-12-06T12:00:00Z",
+        "status": "active",
+        "record": {
+          "structure": "entry",
+          "contentTypes": [
+            "https://schema.org/Event"
+          ],
+          "subject": "https://events.example/event/98dgnEAYMv3",
+          "name": {
+            "en": "39C3 – Power Cycles",
+            "de": "39C3 – Power Cycles"
+          },
+          "summary": {
+            "en": "Four days of talks, workshops and community activities in Hamburg.",
+            "de": "Vier Tage mit Vorträgen, Workshops und Community-Aktivitäten in Hamburg."
+          },
+          "defaultLanguage": "en",
+          "url": "https://events.example/event/98dgnEAYMv3",
+          "representations": [
+            {
+              "href": "https://events.example/event/98dgnEAYMv3/ical",
+              "mediaType": "text/calendar",
+              "scope": "occurrence"
+            }
+          ],
+          "time": {
+            "kind": "date",
+            "start": "2025-12-27",
+            "end": "2025-12-31",
+            "timezone": "Europe/Berlin"
+          },
+          "location": {
+            "name": {
+              "en": "CCH – Congress Center Hamburg",
+              "de": "CCH – Congress Center Hamburg"
+            },
+            "address": {
+              "streetAddress": "Congresspl. 1",
+              "postalCode": "20355",
+              "addressLocality": "Hamburg",
+              "addressCountry": "DE"
+            }
+          },
+          "relations": [
+            {
+              "predicate": "https://schema.org/isPartOf",
+              "target": "https://publisher.example/date/publications/ccc-events"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "state": "updated",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/39c3-infrastructure",
+      "modified": 200,
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://publisher.example/date/publications/39c3-infrastructure",
+        "publisher": "https://publisher.example/date",
+        "revision": 2,
+        "updated": "2026-12-07T12:00:00Z",
+        "status": "withdrawn",
+        "reason": "unpublished"
+      }
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}

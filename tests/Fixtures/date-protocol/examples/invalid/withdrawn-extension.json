@@ -1,0 +1,15 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/discovery/session-123",
+  "publisher": "https://publisher.example/date",
+  "revision": 19,
+  "updated": "2026-11-19T13:00:00Z",
+  "status": "withdrawn",
+  "reason": "unpublished",
+  "extensions": {
+    "https://publisher.example/preview": {
+      "name": "Former private preview"
+    }
+  }
+}

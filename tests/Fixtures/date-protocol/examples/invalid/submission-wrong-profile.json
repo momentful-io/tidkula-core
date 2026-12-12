@@ -1,0 +1,9 @@
+{
+  "profile": "https://publisher.example/profiles/unsupported-submission/v1",
+  "items": [
+    {
+      "state": "deleted",
+      "id": "https://publisher.example/discovery/removed-opaque-id"
+    }
+  ]
+}

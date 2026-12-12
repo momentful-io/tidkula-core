@@ -1,0 +1,6 @@
+{
+  "type": "https://momentful.io/date/problems/resync-required",
+  "title": "Feed generation replaced",
+  "status": 410,
+  "descriptor": "https://publisher.example/date/service"
+}

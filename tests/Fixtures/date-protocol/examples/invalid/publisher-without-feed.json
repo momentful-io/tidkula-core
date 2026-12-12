@@ -1,0 +1,25 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Service",
+  "id": "https://index-a.example/date",
+  "protocolVersion": "0.0.1",
+  "profiles": [
+    "https://momentful.io/date/profiles/core/0.0.1",
+    "https://momentful.io/date/profiles/submission/0.0.1",
+    "https://momentful.io/date/profiles/search/0.0.1"
+  ],
+  "roles": [
+    "publisher"
+  ],
+  "search": "https://index-a.example/date/search",
+  "submission": "https://index-a.example/date/submission",
+  "coverage": [
+    {
+      "publisher": "https://publisher.example/date",
+      "from": "2026-12-01T00:00:00Z",
+      "until": "2027-02-01T00:00:00Z",
+      "complete": false
+    }
+  ],
+  "name": "Example publisher"
+}

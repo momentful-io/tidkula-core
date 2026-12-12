@@ -1,0 +1,68 @@
+{
+  "license": "https://license.example/terms",
+  "items": [
+    {
+      "id": "https://clock.example/date/publications/a",
+      "kind": "date-publication",
+      "modified": 1796558395000000,
+      "state": "updated",
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://clock.example/date/publications/a",
+        "publisher": "https://clock.example/date",
+        "revision": 1796558395000000,
+        "updated": "2026-12-06T11:59:55Z",
+        "status": "active",
+        "record": {
+          "structure": "collection",
+          "contentTypes": [
+            "https://schema.org/Collection",
+            "https://momentful.io/date/vocab#Calendar"
+          ],
+          "name": "Conference calendar a",
+          "url": "https://events.example/calendars/a",
+          "representations": [
+            {
+              "href": "https://events.example/calendars/a.ics",
+              "mediaType": "text/calendar",
+              "scope": "collection"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://clock.example/date/publications/b",
+      "kind": "date-publication",
+      "modified": 1796558395000000,
+      "state": "updated",
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://clock.example/date/publications/b",
+        "publisher": "https://clock.example/date",
+        "revision": 1796558395000000,
+        "updated": "2026-12-06T11:59:55Z",
+        "status": "active",
+        "record": {
+          "structure": "collection",
+          "contentTypes": [
+            "https://schema.org/Collection",
+            "https://momentful.io/date/vocab#Calendar"
+          ],
+          "name": "Conference calendar b",
+          "url": "https://events.example/calendars/b",
+          "representations": [
+            {
+              "href": "https://events.example/calendars/b.ics",
+              "mediaType": "text/calendar",
+              "scope": "collection"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "next": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=1796558395000000"
+}

@@ -1,0 +1,31 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/discovery/mixed-representations",
+  "publisher": "https://publisher.example/date",
+  "revision": 1,
+  "updated": "2026-12-07T12:00:00Z",
+  "status": "active",
+  "record": {
+    "structure": "entry",
+    "contentTypes": [
+      "https://schema.org/Event"
+    ],
+    "name": {
+      "en": "Session with an individual export and a programme export"
+    },
+    "url": "https://publisher.example/sessions/mixed-representations",
+    "representations": [
+      {
+        "href": "https://publisher.example/sessions/mixed-representations.ics",
+        "mediaType": "text/calendar",
+        "scope": "occurrence"
+      },
+      {
+        "href": "https://publisher.example/programme.ics",
+        "mediaType": "text/calendar",
+        "scope": "collection"
+      }
+    ]
+  }
+}

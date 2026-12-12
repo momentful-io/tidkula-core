@@ -1,0 +1,79 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/discovery/calendar",
+  "publisher": "https://publisher.example/date",
+  "revision": 17,
+  "updated": "2026-11-19T11:30:00Z",
+  "status": "active",
+  "record": {
+    "structure": "collection",
+    "contentTypes": [
+      "https://momentful.io/date/vocab#Calendar"
+    ],
+    "sourceType": "https://publisher.example/vocab/ConferenceSession",
+    "subject": "https://publisher.example/sessions/123",
+    "name": {
+      "en": "Ocean software calendar"
+    },
+    "summary": {
+      "de": "Ein praktischer Einstieg in reproduzierbare Sensor-Datenverarbeitung.",
+      "en": "A practical introduction to reproducible sensor-data processing."
+    },
+    "defaultLanguage": "en",
+    "contentLanguages": [
+      "en"
+    ],
+    "location": {
+      "name": {
+        "de": "Konferenzraum 1",
+        "en": "Conference room 1"
+      },
+      "address": {
+        "addressLocality": "Hamburg",
+        "addressCountry": "DE"
+      },
+      "geo": {
+        "latitude": 53.56,
+        "longitude": 9.97
+      }
+    },
+    "keywords": [
+      "ocean",
+      "sensor data",
+      "Python"
+    ],
+    "url": "https://publisher.example/sessions/123",
+    "representations": [
+      {
+        "href": "https://publisher.example/calendars/ocean.ics",
+        "mediaType": "text/calendar",
+        "scope": "collection"
+      }
+    ],
+    "media": [
+      {
+        "role": "icon",
+        "url": "https://publisher.example/media/icon.png",
+        "mediaType": "image/png",
+        "width": 256,
+        "height": 256,
+        "alt": {
+          "de": "Konferenzlogo",
+          "en": "Conference logo"
+        }
+      }
+    ],
+    "time": {
+      "kind": "date",
+      "start": "2026-12-28",
+      "end": "2026-12-31"
+    },
+    "relations": [
+      {
+        "predicate": "https://schema.org/isPartOf",
+        "target": "https://other.example/discovery/festival"
+      }
+    ]
+  }
+}

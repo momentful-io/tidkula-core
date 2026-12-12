@@ -1,0 +1,57 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/date/publications/easterhegg-2027",
+  "publisher": "https://publisher.example/date",
+  "revision": 1,
+  "updated": "2026-12-06T12:00:00Z",
+  "status": "active",
+  "record": {
+    "structure": "entry",
+    "contentTypes": [
+      "https://schema.org/Event"
+    ],
+    "subject": "https://events.example/event/dz04jX39M3N",
+    "name": {
+      "en": "Easterhegg 2027",
+      "de": "Easterhegg 2027"
+    },
+    "summary": {
+      "en": "An Easter gathering for workshops, exchange and hacking in Vienna.",
+      "de": "Ein Ostertreffen für Workshops, Austausch und Hacking in Wien."
+    },
+    "defaultLanguage": "en",
+    "url": "https://events.example/event/dz04jX39M3N",
+    "representations": [
+      {
+        "href": "https://events.example/event/dz04jX39M3N/ical",
+        "mediaType": "text/calendar",
+        "scope": "occurrence"
+      }
+    ],
+    "time": {
+      "kind": "date",
+      "start": "2027-03-26",
+      "end": "2027-03-30",
+      "timezone": "Europe/Vienna"
+    },
+    "location": {
+      "name": {
+        "en": "TU Wien, Gußhaus Campus",
+        "de": "Technische Universität Wien, Campus Gußhaus"
+      },
+      "address": {
+        "streetAddress": "Gußhausstraße 25-29",
+        "postalCode": "1040",
+        "addressLocality": "Wien",
+        "addressCountry": "AT"
+      }
+    },
+    "relations": [
+      {
+        "predicate": "https://schema.org/isPartOf",
+        "target": "https://publisher.example/date/publications/ccc-events"
+      }
+    ]
+  }
+}

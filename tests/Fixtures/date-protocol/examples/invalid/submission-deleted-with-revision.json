@@ -1,0 +1,9 @@
+{
+  "results": [
+    {
+      "id": "https://publisher.example/discovery/removed-opaque-id",
+      "result": "deleted",
+      "revision": 1
+    }
+  ]
+}

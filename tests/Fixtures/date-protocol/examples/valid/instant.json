@@ -1,0 +1,85 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Publication",
+  "id": "https://publisher.example/discovery/instant",
+  "publisher": "https://publisher.example/date",
+  "revision": 17,
+  "updated": "2026-11-19T11:30:00Z",
+  "status": "active",
+  "record": {
+    "structure": "entry",
+    "contentTypes": [
+      "https://schema.org/Event",
+      "https://momentful.io/date/vocab#Session"
+    ],
+    "sourceType": "https://publisher.example/vocab/ConferenceSession",
+    "subject": "https://publisher.example/sessions/123",
+    "name": {
+      "de": "Ozeanographische Sensordaten verarbeiten",
+      "en": "Processing oceanographic sensor data"
+    },
+    "summary": {
+      "de": "Ein praktischer Einstieg in reproduzierbare Sensor-Datenverarbeitung.",
+      "en": "A practical introduction to reproducible sensor-data processing."
+    },
+    "defaultLanguage": "en",
+    "contentLanguages": [
+      "en"
+    ],
+    "time": {
+      "kind": "instant",
+      "at": "2026-12-28T14:00:00Z"
+    },
+    "location": {
+      "name": {
+        "de": "Konferenzraum 1",
+        "en": "Conference room 1"
+      },
+      "address": {
+        "addressLocality": "Hamburg",
+        "addressCountry": "DE"
+      },
+      "geo": {
+        "latitude": 53.56,
+        "longitude": 9.97
+      }
+    },
+    "keywords": [
+      "ocean",
+      "sensor data",
+      "Python"
+    ],
+    "url": "https://publisher.example/sessions/123",
+    "representations": [
+      {
+        "href": "https://publisher.example/sessions/123.ics",
+        "mediaType": "text/calendar",
+        "scope": "occurrence"
+      },
+      {
+        "href": "https://publisher.example/sessions/123.xcs",
+        "mediaType": "application/calendar+xml",
+        "scope": "occurrence"
+      },
+      {
+        "href": "https://publisher.example/api/sessions/123",
+        "mediaType": "application/json",
+        "profile": "https://publisher.example/profiles/public-session/v1",
+        "scope": "occurrence"
+      }
+    ],
+    "media": [
+      {
+        "role": "icon",
+        "url": "https://publisher.example/media/icon.png",
+        "mediaType": "image/png",
+        "width": 256,
+        "height": 256,
+        "alt": {
+          "de": "Konferenzlogo",
+          "en": "Conference logo"
+        }
+      }
+    ]
+  }
+}

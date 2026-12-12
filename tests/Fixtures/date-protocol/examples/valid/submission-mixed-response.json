@@ -1,0 +1,18 @@
+{
+  "results": [
+    {
+      "id": "https://publisher.example/discovery/session-123",
+      "revision": 17,
+      "result": "accepted"
+    },
+    {
+      "id": "https://publisher.example/discovery/removed-opaque-id",
+      "result": "deleted"
+    },
+    {
+      "id": "https://publisher.example/date/publications/39c3-infrastructure",
+      "revision": 2,
+      "result": "accepted"
+    }
+  ]
+}

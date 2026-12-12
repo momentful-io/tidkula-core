@@ -1,0 +1,24 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Service",
+  "id": "https://clock.example/date",
+  "name": "Conference publisher",
+  "protocolVersion": "0.0.1",
+  "roles": [
+    "publisher"
+  ],
+  "profiles": [
+    "https://momentful.io/date/profiles/core/0.0.1",
+    "https://momentful.io/date/profiles/rpde/0.0.1"
+  ],
+  "feeds": [
+    {
+      "id": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631",
+      "url": "https://clock.example/date/feeds/a50fd936-2ac0-42e5-b01d-b790c5cfa631",
+      "epoch": "a50fd936-2ac0-42e5-b01d-b790c5cfa631",
+      "profile": "https://momentful.io/date/profiles/rpde/0.0.1",
+      "minCursor": 0,
+      "pollInterval": 60
+    }
+  ]
+}

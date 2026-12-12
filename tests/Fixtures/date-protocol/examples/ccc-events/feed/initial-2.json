@@ -1,0 +1,230 @@
+{
+  "next": "https://publisher.example/date/feeds/c90fd936-2ac0-42e5-b01d-b790c5cfa631?afterChangeNumber=108",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "items": [
+    {
+      "state": "updated",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/39c3-programme",
+      "modified": 105,
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://publisher.example/date/publications/39c3-programme",
+        "publisher": "https://publisher.example/date",
+        "revision": 1,
+        "updated": "2026-12-06T12:00:00Z",
+        "status": "active",
+        "record": {
+          "structure": "collection",
+          "contentTypes": [
+            "https://schema.org/Collection",
+            "https://momentful.io/date/vocab#Schedule"
+          ],
+          "subject": "https://events.example/schedule/rwXgAB34xQe",
+          "name": {
+            "en": "39C3 Schedule",
+            "de": "Fahrplan 39C3"
+          },
+          "summary": {
+            "en": "Programme collection for 39C3, with separately discoverable sessions.",
+            "de": "Programmsammlung des 39C3 mit einzeln auffindbaren Sessions."
+          },
+          "defaultLanguage": "en",
+          "url": "https://events.example/schedule/rwXgAB34xQe",
+          "representations": [
+            {
+              "href": "https://events.example/schedule/rwXgAB34xQe/ical",
+              "mediaType": "text/calendar",
+              "scope": "collection"
+            },
+            {
+              "href": "https://events.example/schedule/rwXgAB34xQe/schedule.json",
+              "mediaType": "application/json",
+              "scope": "collection"
+            }
+          ],
+          "time": {
+            "kind": "date",
+            "start": "2025-12-27",
+            "end": "2025-12-31",
+            "timezone": "Europe/Berlin"
+          },
+          "relations": [
+            {
+              "predicate": "https://schema.org/isPartOf",
+              "target": "https://publisher.example/date/publications/39c3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "state": "updated",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/39c3-opening",
+      "modified": 106,
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://publisher.example/date/publications/39c3-opening",
+        "publisher": "https://publisher.example/date",
+        "revision": 1,
+        "updated": "2026-12-06T12:00:00Z",
+        "status": "active",
+        "record": {
+          "structure": "entry",
+          "contentTypes": [
+            "https://schema.org/Event",
+            "https://momentful.io/date/vocab#Session"
+          ],
+          "subject": "https://events.example/session/awKMm6ZagmP",
+          "name": {
+            "en": "Opening Ceremony",
+            "de": "Eröffnungsveranstaltung"
+          },
+          "summary": {
+            "en": "Welcome and an introduction to the congress.",
+            "de": "Begrüßung und Einführung in den Kongress."
+          },
+          "defaultLanguage": "en",
+          "url": "https://events.example/session/awKMm6ZagmP",
+          "representations": [
+            {
+              "href": "https://events.example/session/awKMm6ZagmP/ical",
+              "mediaType": "text/calendar",
+              "scope": "occurrence"
+            }
+          ],
+          "time": {
+            "kind": "interval",
+            "start": "2025-12-27T10:30:00+01:00",
+            "end": "2025-12-27T11:00:00+01:00",
+            "timezone": "Europe/Berlin"
+          },
+          "location": {
+            "name": {
+              "en": "Room One",
+              "de": "Raum One"
+            }
+          },
+          "relations": [
+            {
+              "predicate": "https://schema.org/isPartOf",
+              "target": "https://publisher.example/date/publications/39c3-programme"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "state": "updated",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/39c3-infrastructure",
+      "modified": 107,
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://publisher.example/date/publications/39c3-infrastructure",
+        "publisher": "https://publisher.example/date",
+        "revision": 1,
+        "updated": "2026-12-06T12:00:00Z",
+        "status": "active",
+        "record": {
+          "structure": "entry",
+          "contentTypes": [
+            "https://schema.org/Event",
+            "https://momentful.io/date/vocab#Session"
+          ],
+          "subject": "https://events.example/session/ky1O71ZngeQ",
+          "name": {
+            "en": "Infrastructure Review",
+            "de": "Infrastruktur-Rückblick"
+          },
+          "summary": {
+            "en": "A look at the congress infrastructure. No concrete session time is provided.",
+            "de": "Ein Blick auf die Kongressinfrastruktur. Eine konkrete Session-Zeit ist nicht angegeben."
+          },
+          "defaultLanguage": "en",
+          "url": "https://events.example/session/ky1O71ZngeQ",
+          "representations": [
+            {
+              "href": "https://events.example/session/ky1O71ZngeQ/ical",
+              "mediaType": "text/calendar",
+              "scope": "occurrence"
+            }
+          ],
+          "location": {
+            "name": {
+              "en": "Room Zero",
+              "de": "Raum Zero"
+            }
+          },
+          "relations": [
+            {
+              "predicate": "https://schema.org/isPartOf",
+              "target": "https://publisher.example/date/publications/39c3-programme"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "state": "updated",
+      "kind": "date-publication",
+      "id": "https://publisher.example/date/publications/39c3-closing",
+      "modified": 108,
+      "data": {
+        "@context": "https://momentful.io/date/context/0.0.1",
+        "type": "Publication",
+        "id": "https://publisher.example/date/publications/39c3-closing",
+        "publisher": "https://publisher.example/date",
+        "revision": 1,
+        "updated": "2026-12-06T12:00:00Z",
+        "status": "active",
+        "record": {
+          "structure": "entry",
+          "contentTypes": [
+            "https://schema.org/Event",
+            "https://momentful.io/date/vocab#Session"
+          ],
+          "subject": "https://events.example/session/d5yOD9vpMJj",
+          "name": {
+            "en": "Closing Ceremony",
+            "de": "Abschlussveranstaltung"
+          },
+          "summary": {
+            "en": "A closing session with a known start and no stated end time.",
+            "de": "Eine Abschlussveranstaltung mit bekanntem Beginn und ohne angegebene Endzeit."
+          },
+          "defaultLanguage": "en",
+          "url": "https://events.example/session/d5yOD9vpMJj",
+          "representations": [
+            {
+              "href": "https://events.example/session/d5yOD9vpMJj/ical",
+              "mediaType": "text/calendar",
+              "scope": "occurrence"
+            }
+          ],
+          "time": {
+            "kind": "start",
+            "start": "2025-12-30T16:00:00+01:00",
+            "timezone": "Europe/Berlin"
+          },
+          "location": {
+            "name": {
+              "en": "Room One",
+              "de": "Raum One"
+            }
+          },
+          "relations": [
+            {
+              "predicate": "https://schema.org/isPartOf",
+              "target": "https://publisher.example/date/publications/39c3-programme"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

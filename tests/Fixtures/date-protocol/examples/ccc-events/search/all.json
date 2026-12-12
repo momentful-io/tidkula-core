@@ -1,0 +1,425 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "SearchPage",
+  "id": "https://index.example/date/search?limit=20",
+  "asOf": "2026-12-06T12:00:00Z",
+  "timezone": "Europe/Berlin",
+  "items": [
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/39c3",
+      "publisher": "https://publisher.example/date",
+      "revision": 1,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "entry",
+        "contentTypes": [
+          "https://schema.org/Event"
+        ],
+        "subject": "https://events.example/event/98dgnEAYMv3",
+        "name": {
+          "en": "39C3 – Power Cycles",
+          "de": "39C3 – Power Cycles"
+        },
+        "summary": {
+          "en": "Four days of talks, workshops and community activities in Hamburg.",
+          "de": "Vier Tage mit Vorträgen, Workshops und Community-Aktivitäten in Hamburg."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/event/98dgnEAYMv3",
+        "representations": [
+          {
+            "href": "https://events.example/event/98dgnEAYMv3/ical",
+            "mediaType": "text/calendar",
+            "scope": "occurrence"
+          }
+        ],
+        "time": {
+          "kind": "date",
+          "start": "2025-12-27",
+          "end": "2025-12-31",
+          "timezone": "Europe/Berlin"
+        },
+        "location": {
+          "name": {
+            "en": "CCH – Congress Center Hamburg",
+            "de": "CCH – Congress Center Hamburg"
+          },
+          "address": {
+            "streetAddress": "Congresspl. 1",
+            "postalCode": "20355",
+            "addressLocality": "Hamburg",
+            "addressCountry": "DE"
+          }
+        },
+        "relations": [
+          {
+            "predicate": "https://schema.org/isPartOf",
+            "target": "https://publisher.example/date/publications/ccc-events"
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/39c3-programme",
+      "publisher": "https://publisher.example/date",
+      "revision": 1,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "collection",
+        "contentTypes": [
+          "https://schema.org/Collection",
+          "https://momentful.io/date/vocab#Schedule"
+        ],
+        "subject": "https://events.example/schedule/rwXgAB34xQe",
+        "name": {
+          "en": "39C3 Schedule",
+          "de": "Fahrplan 39C3"
+        },
+        "summary": {
+          "en": "Programme collection for 39C3, with separately discoverable sessions.",
+          "de": "Programmsammlung des 39C3 mit einzeln auffindbaren Sessions."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/schedule/rwXgAB34xQe",
+        "representations": [
+          {
+            "href": "https://events.example/schedule/rwXgAB34xQe/ical",
+            "mediaType": "text/calendar",
+            "scope": "collection"
+          },
+          {
+            "href": "https://events.example/schedule/rwXgAB34xQe/schedule.json",
+            "mediaType": "application/json",
+            "scope": "collection"
+          }
+        ],
+        "time": {
+          "kind": "date",
+          "start": "2025-12-27",
+          "end": "2025-12-31",
+          "timezone": "Europe/Berlin"
+        },
+        "relations": [
+          {
+            "predicate": "https://schema.org/isPartOf",
+            "target": "https://publisher.example/date/publications/39c3"
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/39c3-opening",
+      "publisher": "https://publisher.example/date",
+      "revision": 1,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "entry",
+        "contentTypes": [
+          "https://schema.org/Event",
+          "https://momentful.io/date/vocab#Session"
+        ],
+        "subject": "https://events.example/session/awKMm6ZagmP",
+        "name": {
+          "en": "Opening Ceremony",
+          "de": "Eröffnungsveranstaltung"
+        },
+        "summary": {
+          "en": "Welcome and an introduction to the congress.",
+          "de": "Begrüßung und Einführung in den Kongress."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/session/awKMm6ZagmP",
+        "representations": [
+          {
+            "href": "https://events.example/session/awKMm6ZagmP/ical",
+            "mediaType": "text/calendar",
+            "scope": "occurrence"
+          }
+        ],
+        "time": {
+          "kind": "interval",
+          "start": "2025-12-27T10:30:00+01:00",
+          "end": "2025-12-27T11:00:00+01:00",
+          "timezone": "Europe/Berlin"
+        },
+        "location": {
+          "name": {
+            "en": "Room One",
+            "de": "Raum One"
+          }
+        },
+        "relations": [
+          {
+            "predicate": "https://schema.org/isPartOf",
+            "target": "https://publisher.example/date/publications/39c3-programme"
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/39c3-closing",
+      "publisher": "https://publisher.example/date",
+      "revision": 1,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "entry",
+        "contentTypes": [
+          "https://schema.org/Event",
+          "https://momentful.io/date/vocab#Session"
+        ],
+        "subject": "https://events.example/session/d5yOD9vpMJj",
+        "name": {
+          "en": "Closing Ceremony",
+          "de": "Abschlussveranstaltung"
+        },
+        "summary": {
+          "en": "A closing session with a known start and no stated end time.",
+          "de": "Eine Abschlussveranstaltung mit bekanntem Beginn und ohne angegebene Endzeit."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/session/d5yOD9vpMJj",
+        "representations": [
+          {
+            "href": "https://events.example/session/d5yOD9vpMJj/ical",
+            "mediaType": "text/calendar",
+            "scope": "occurrence"
+          }
+        ],
+        "time": {
+          "kind": "start",
+          "start": "2025-12-30T16:00:00+01:00",
+          "timezone": "Europe/Berlin"
+        },
+        "location": {
+          "name": {
+            "en": "Room One",
+            "de": "Raum One"
+          }
+        },
+        "relations": [
+          {
+            "predicate": "https://schema.org/isPartOf",
+            "target": "https://publisher.example/date/publications/39c3-programme"
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/40c3",
+      "publisher": "https://publisher.example/date",
+      "revision": 1,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "entry",
+        "contentTypes": [
+          "https://schema.org/Event"
+        ],
+        "subject": "https://events.example/event/q5D4xRzyMbG",
+        "name": {
+          "en": "40C3 – Model Citizens",
+          "de": "40C3 – Model Citizens"
+        },
+        "summary": {
+          "en": "A Chaos community gathering at Hamburg Messe.",
+          "de": "Ein Treffen der Chaos-Community auf der Hamburg Messe."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/event/q5D4xRzyMbG",
+        "representations": [
+          {
+            "href": "https://events.example/event/q5D4xRzyMbG/ical",
+            "mediaType": "text/calendar",
+            "scope": "occurrence"
+          }
+        ],
+        "time": {
+          "kind": "date",
+          "start": "2026-12-27",
+          "end": "2026-12-31",
+          "timezone": "Europe/Berlin"
+        },
+        "location": {
+          "name": {
+            "en": "Hamburg Messe",
+            "de": "Hamburg Messe"
+          },
+          "address": {
+            "streetAddress": "Messeplatz 1",
+            "postalCode": "20357",
+            "addressLocality": "Hamburg",
+            "addressCountry": "DE"
+          }
+        },
+        "relations": [
+          {
+            "predicate": "https://schema.org/isPartOf",
+            "target": "https://publisher.example/date/publications/ccc-events"
+          }
+        ]
+      },
+      "expires": "2027-01-31T00:00:00Z"
+    },
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/easterhegg-2027",
+      "publisher": "https://publisher.example/date",
+      "revision": 1,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "entry",
+        "contentTypes": [
+          "https://schema.org/Event"
+        ],
+        "subject": "https://events.example/event/dz04jX39M3N",
+        "name": {
+          "en": "Easterhegg 2027",
+          "de": "Easterhegg 2027"
+        },
+        "summary": {
+          "en": "An Easter gathering for workshops, exchange and hacking in Vienna.",
+          "de": "Ein Ostertreffen für Workshops, Austausch und Hacking in Wien."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/event/dz04jX39M3N",
+        "representations": [
+          {
+            "href": "https://events.example/event/dz04jX39M3N/ical",
+            "mediaType": "text/calendar",
+            "scope": "occurrence"
+          }
+        ],
+        "time": {
+          "kind": "date",
+          "start": "2027-03-26",
+          "end": "2027-03-30",
+          "timezone": "Europe/Vienna"
+        },
+        "location": {
+          "name": {
+            "en": "TU Wien, Gußhaus Campus",
+            "de": "Technische Universität Wien, Campus Gußhaus"
+          },
+          "address": {
+            "streetAddress": "Gußhausstraße 25-29",
+            "postalCode": "1040",
+            "addressLocality": "Wien",
+            "addressCountry": "AT"
+          }
+        },
+        "relations": [
+          {
+            "predicate": "https://schema.org/isPartOf",
+            "target": "https://publisher.example/date/publications/ccc-events"
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/39c3-infrastructure",
+      "publisher": "https://publisher.example/date",
+      "revision": 1,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "entry",
+        "contentTypes": [
+          "https://schema.org/Event",
+          "https://momentful.io/date/vocab#Session"
+        ],
+        "subject": "https://events.example/session/ky1O71ZngeQ",
+        "name": {
+          "en": "Infrastructure Review",
+          "de": "Infrastruktur-Rückblick"
+        },
+        "summary": {
+          "en": "A look at the congress infrastructure. No concrete session time is provided.",
+          "de": "Ein Blick auf die Kongressinfrastruktur. Eine konkrete Session-Zeit ist nicht angegeben."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/session/ky1O71ZngeQ",
+        "representations": [
+          {
+            "href": "https://events.example/session/ky1O71ZngeQ/ical",
+            "mediaType": "text/calendar",
+            "scope": "occurrence"
+          }
+        ],
+        "location": {
+          "name": {
+            "en": "Room Zero",
+            "de": "Raum Zero"
+          }
+        },
+        "relations": [
+          {
+            "predicate": "https://schema.org/isPartOf",
+            "target": "https://publisher.example/date/publications/39c3-programme"
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://momentful.io/date/context/0.0.1",
+      "type": "Publication",
+      "id": "https://publisher.example/date/publications/ccc-events",
+      "publisher": "https://publisher.example/date",
+      "revision": 1,
+      "updated": "2026-12-06T12:00:00Z",
+      "status": "active",
+      "record": {
+        "structure": "collection",
+        "contentTypes": [
+          "https://schema.org/Collection",
+          "https://momentful.io/date/vocab#Calendar"
+        ],
+        "subject": "https://events.example/@ccc/events",
+        "name": {
+          "en": "CCC Events",
+          "de": "CCC Events"
+        },
+        "summary": {
+          "en": "Events of the Chaos Computer Club and the Chaos community.",
+          "de": "Veranstaltungen des Chaos Computer Clubs und der Chaos-Community."
+        },
+        "defaultLanguage": "en",
+        "url": "https://events.example/@ccc/events",
+        "representations": [
+          {
+            "href": "https://events.example/@CCC/events/ical",
+            "mediaType": "text/calendar",
+            "scope": "collection"
+          },
+          {
+            "href": "https://events.example/@CCC/events/atom",
+            "mediaType": "application/atom+xml",
+            "scope": "collection"
+          },
+          {
+            "href": "https://events.example/@CCC/events/rss",
+            "mediaType": "application/rss+xml",
+            "scope": "collection"
+          }
+        ]
+      }
+    }
+  ]
+}

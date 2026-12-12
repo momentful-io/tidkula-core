@@ -1,0 +1,26 @@
+{
+  "@context": "https://momentful.io/date/context/0.0.1",
+  "type": "Service",
+  "id": "https://index.example/date",
+  "protocolVersion": "0.0.1",
+  "profiles": [
+    "https://momentful.io/date/profiles/core/0.0.1",
+    "https://momentful.io/date/profiles/rpde/0.0.1",
+    "https://momentful.io/date/profiles/search/0.0.1"
+  ],
+  "roles": [
+    "index"
+  ],
+  "feeds": [
+    {
+      "id": "https://index.example/date/feeds/d92701ad-dd58-462b-aac6-dff2ec0e0ead",
+      "url": "https://index.example/date/feeds/d92701ad-dd58-462b-aac6-dff2ec0e0ead",
+      "epoch": "d92701ad-dd58-462b-aac6-dff2ec0e0ead",
+      "profile": "https://momentful.io/date/profiles/rpde/0.0.1",
+      "minCursor": 0,
+      "pollInterval": 60
+    }
+  ],
+  "search": "https://index.example/date/search",
+  "name": "Example index"
+}
